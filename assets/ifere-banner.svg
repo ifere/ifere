@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img" aria-labelledby="title description">
+  <title id="title">Immanuel Ifere</title>
+  <desc id="description">AI engineer working on agents, voice, and on-device AI.</desc>
+  <defs>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <path d="M 19 0 H 0 V 19" fill="none" stroke="#a7bdb0" stroke-opacity=".13"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#171c1a"/>
+      <stop offset="1" stop-color="#101312"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="0" y="0" width="960" height="274" rx="17"/></clipPath>
+    <linearGradient id="signal" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#6e9280"/>
+      <stop offset=".55" stop-color="#d5f6d3"/>
+      <stop offset="1" stop-color="#6e9280"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="274" fill="url(#panel)"/>
+    <rect x="614" width="346" height="274" fill="url(#grid)"/>
+    <path d="M 635 0 V 274" stroke="#35443c"/>
+    <path d="M 0 223.5 H 960" stroke="#35443c"/>
+    <text x="40" y="47" fill="#c4dec9" font-family="SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="3">IFERE.DEV</text>
+    <text x="36" y="120" fill="#f1f5ed" font-family="Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="58" letter-spacing="-2.6">IMMANUEL IFERE</text>
+    <text x="40" y="169" fill="#c4dec9" font-family="Helvetica Neue,Arial,sans-serif" font-weight="500" font-size="25">AI Engineer</text>
+    <text x="40" y="252" fill="#adc2b4" font-family="SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2.1">AGENTS  /  VOICE  /  ON-DEVICE AI</text>
+    <g aria-hidden="true">
+      <rect x="666" y="44" width="263" height="145" rx="10" fill="#131a16" fill-opacity=".84" stroke="#3d5145"/>
+      <path d="M 685 116.5 H 909" stroke="#45594c" stroke-dasharray="2 5"/>
+      <path d="M 686 112 V 121 M 697 107 V 126 M 708 112 V 121 M 719 101 V 132 M 730 94 V 139 M 741 83 V 150 M 752 102 V 131 M 763 75 V 158 M 774 92 V 141 M 785 103 V 130 M 796 83 V 150 M 807 67 V 166 M 818 88 V 145 M 829 101 V 132 M 840 89 V 144 M 851 100 V 133 M 862 107 V 126 M 873 96 V 137 M 884 105 V 128 M 895 112 V 121 M 906 109 V 124" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="686" cy="248" r="4.5" fill="#b6e7b4"/>
+      <text x="700" y="252" fill="#adc2b4" font-family="SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2.1">LONDON / REMOTE</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="273" rx="16.5" fill="none" stroke="#405247"/>
+</svg>
