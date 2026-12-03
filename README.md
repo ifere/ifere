@@ -1,8 +1,8 @@
-<a href="https://ifere.dev/"><img src="assets/ifere-banner.svg" width="960" alt="Immanuel Ifere, Software Engineer and AI Engineer."></a>
+<a href="https://ifere.dev/"><img src="assets/ifere-banner.svg" width="960" alt="Immanuel Ifere, Software Engineer."></a>
 
 I build backend services, developer tools, and web and mobile products. My work also includes AI agents, conversational voice, and on-device inference. I take products from API design and infrastructure through to the interface and release.
 
-**Open to software engineering and AI engineering roles in London or remotely.**
+**Open to software engineering roles in London or remotely.**
 
 [Portfolio and CV request](https://ifere.dev/) · [LinkedIn](https://www.linkedin.com/in/immanuel-ifere/) · [Email](mailto:immanuelifere@gmail.com)
 

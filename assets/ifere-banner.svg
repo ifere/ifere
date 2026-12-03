@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img" aria-labelledby="title description">
   <title id="title">Immanuel Ifere</title>
-  <desc id="description">Software engineer and AI engineer building APIs, web and mobile products, and AI systems.</desc>
+  <desc id="description">Software engineer building APIs, web and mobile products, and AI systems.</desc>
   <defs>
     <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
       <path d="M 19 0 H 0 V 19" fill="none" stroke="#a7bdb0" stroke-opacity=".13"/>
@@ -23,7 +23,7 @@
     <path d="M 0 223.5 H 960" stroke="#35443c"/>
     <text x="40" y="47" fill="#c4dec9" font-family="SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="3">IFERE.DEV</text>
     <text x="36" y="120" fill="#f1f5ed" font-family="Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="58" letter-spacing="-2.6">IMMANUEL IFERE</text>
-    <text x="40" y="169" fill="#c4dec9" font-family="Helvetica Neue,Arial,sans-serif" font-weight="500" font-size="25">Software Engineer · AI Engineer</text>
+    <text x="40" y="169" fill="#c4dec9" font-family="Helvetica Neue,Arial,sans-serif" font-weight="500" font-size="25">Software Engineer</text>
     <text x="40" y="252" fill="#adc2b4" font-family="SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2.1">APIs  /  WEB &amp; MOBILE  /  AI SYSTEMS</text>
     <g aria-hidden="true">
       <rect x="666" y="44" width="263" height="145" rx="10" fill="#131a16" fill-opacity=".84" stroke="#3d5145"/>
